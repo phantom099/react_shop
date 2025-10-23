@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:#1a1a1a;
+    font-family: 'Chakra Petch', sans-serif;
+}
+.wrapper{
+    max-width: 1280px;
+    margin: 50px auto;
+}
+
+header{
+   position: relative;
+}
+
+header .lodo {
+    font-weight: 600;
+    font-size: 20px;
+}
+header ul.nav{
+    float: right;
+    list-style: upper-alpha;
+}
+header ul.nav li{
+    display: inline;
+    margin-left: 25px;
+    cursor: pointer;
+}
+header ul.nav li a{
+    text-decoration: none;
+}
+header ul.nav li a:hover{
+    opacity: 0.5;
+    color: #fffdfd;
+    font-size: 20px;
+    transition: 0.5s;
+}
+
+header .shop-cart-button{
+    float: right;
+    cursor: pointer;
+    transition: color 0.5s ease;
+    color:rgb(114, 0, 220)
+}
+
+header .shop-cart-button:hover,
+ header .shop-cart-button:active{
+    color: #fffdfd;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+header .shop-cart {
+    position: absolute;
+    top: 30px;
+    right: 0;
+    width: 450px;
+    background-color: #540177;
+    z-index: 1000;
+    padding: 20px;
+
+}
+
+header .shop-cart .empty h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+header .shop-cart .item {
+    width: 100%;
+    float: left;
+    margin-bottom: 20px;
+    padding-bottom: 0px;
+}
+
+header .shop-cart .item img {
+    width: 70px;
+    float: left;
+    margin-right: 20px;
+}
+
+header .shop-cart .item h2 {
+   font-size: 20px;
+   margin-bottom: 10px;
+}
+
+
+header .shop-cart .item b {
+    font-weight: 600;
+    color: #fffdfd;
+}
+
+header .shop-cart .item .delete-item {
+    color:#e5ff00;
+    float:right;
+    position: relative;
+    top: -25px;
+    cursor: pointer;
+    transition: color, transform 0.5s ease;
+}
+
+
+header .shop-cart .item .delete-item:hover {
+    color: #de1010;
+    transform: scale(1.2);
+}
+
+header .shop-cart .summa{
+    float: left;
+    width: 100%;
+    font-weight: 600;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+header .presentation {
+   margin: 50px 0;
+   height: 500px;
+   width: 100%;
+   background: url('./img/jap.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-blend-mode: multiply;
+    background-color: aqua;
+}
+header .presentation::after {
+    content: 'Wellcome';
+    position: absolute;
+    color:aliceblue;
+    top: 200px;
+    left: 70px;
+    width: 30px;
+    font-size: 40px;
+    font-weight: 600;
+}
+header .presentation::before {
+    content: 'to cyberpunk stimulator shop';
+    position: absolute;
+    color:rgb(255, 7, 7);
+    top: 350px;
+    left: 70px;
+    width: 40px;
+    font-size: 25px;
+    font-weight: 200;
+}
+
+.categories div{
+    display: inline-block;
+    background: #540177;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    margin-right: 15px;
+    color:#fff;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0,5s ease;
+}
+
+.categories div:hover {
+    border-color: aqua;
+    transform: scale(1.05);
+}
+
+.full-item{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+    overflow: auto;
+}
+
+.full-item > div {
+    width: 600px;
+    position: relative;
+    margin: 10% auto;
+    padding: 40px 30px;
+    background: #540177;
+    border-radius: 9px;
+}
+
+main{
+    display:flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main .item{
+    width: 30%;
+    margin-bottom: 50px;
+    background-color: #540177;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+main .item img, .full-item img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    transition: transform 500ms ease;
+    cursor: pointer;
+}
+
+main .item img:hover, .full-item img:hover {
+    transform: scale(1.1);
+}
+
+main h2, main p, main b,
+ .full-item h2, .full-item p, .full-item b {
+    margin: 10px 20px;
+    color:greenyellow;
+}
+
+main b, .full-item b {
+    color:aqua;
+}
+
+main .add-to-cart, .full-item .add-to-cart:hover {
+   position: absolute;
+   right: 20px;
+   bottom: 20px;
+   background-color: #92097b;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    line-height: 35px;
+    color:bisque;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+main .add-to-cart:hover, .full-item .add-to-cart:hover {
+    background-color: rgb(162, 0, 170);
+    color: #fff;
+    transition: 0.4s;
+    transform: scale(1.2);
+}
+
+footer{
+    text-align: center;
+    margin-top: 10px;
+}
